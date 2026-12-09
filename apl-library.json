@@ -1,20 +1,20 @@
 {
-  "name": "scour",
-  "package": "scour",
-  "version": "1.0.0",
-  "title": "مكتبة scour — مكتبة scour للغة APL للغة APL",
-  "description": "مكتبة scour للغة APL. كلمات عربية للغة APL تلف حزمة scour.",
-  "entry": "scour_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scour"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scour"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scour"
+ "name": "scour",
+ "package": "scour",
+ "version": "1.0.0",
+ "title": "مكتبة scour للغة APL",
+ "description": "مكتبة scour للغة APL. كلمات عربية للغة APL تلف حزمة scour.",
+ "entry": "scour_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scour"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scour"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scour"
 }
