@@ -3,7 +3,7 @@
  "package": "scour",
  "version": "1.0.0",
  "title": "مكتبة scour للغة APL",
- "description": "مكتبة scour للغة APL. كلمات عربية للغة APL تلف حزمة scour.",
+ "description": "تحسين ملفات SVG وتصغيرها بأسماء عربية: التحويلات والأنماط.",
  "entry": "scour_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
